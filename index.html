@@ -2,7 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Link. House</title>
     <link rel="stylesheet" href="./style/style.css" />
     <link rel="icon" href="./media/Star 1.png" type="image/png" />
@@ -15,11 +15,12 @@
         </div>
         <div class="header__right">
           <nav class="nav header__nav">
-            <a>Репродукции</a>
-            <a>Новинки</a>
-            <a>О нас</a>
+            <a href="#hero">Репродукции</a>
+            <a href="#new">Новинки</a>
+            <a href="#about">О нас</a>
             <svg
               class="card__koshik"
+              aria-label="Корзина"
               width="24"
               height="24"
               viewBox="0 0 24 24"
@@ -65,7 +66,7 @@
       </div>
     </header>
     <main>
-      <section class="hero">
+      <section class="hero" id="hero">
         <div class="container grid">
           <picture class="hero__image">
             <img src="./media/голубь.png" />
@@ -77,89 +78,88 @@
             </h1>
             <p class="hero__text">
               Высокое качество отрисовки на плотной бумаге или льняном холсте.
-              Редкие произведения, доступные цены. Можно научится играть в танки
-              (War Thunder)
+              Редкие произведения, доступные цены.
             </p>
-            <a class="hero__btn">Продукция</a>
+            <a class="hero__btn" href="#catalog">Продукция</a>
           </div>
         </div>
       </section>
-      <section class="catalog">
+      <section class="catalog" id="catalog">
         <div class="container catalog">
           <div class="title__cotalog">
             <h1 class="cotalog_title">Репродукции</h1>
             <div class="cotalog__links">
-              <a class="cotalog_links">Франция</a>
-              <a class="cotalog_links">Германия</a>
-              <a class="cotalog_links">Англия</a>
+              <button class="cotalog_links is-active" type="button" data-country="france">Франция</button>
+              <button class="cotalog_links" type="button" data-country="germany">Германия</button>
+              <button class="cotalog_links" type="button" data-country="england">Англия</button>
             </div>
           </div>
         </div>
       </section>
       <section class="card-catalog">
         <div class="container grid__card">
-          <div class="card-art">
+          <div class="card-art" data-country="france">
             <img class="element" src="./media/03.jpg" />
             <p class="text-card">Марсель Руссо</p>
             <p class="title-card">Охота Амура</p>
             <div class="description-card"><p>Холст, масло (50х80)</p></div>
-            <div class="price-card"><p>14 500 руб</p></div>
-            <div class="btn-card"><a href="#">В корзину</a></div>
+            <div class="price-card"><p>14 500 UAH</p></div>
+            <div class="btn-card"><button type="button">В корзину</button></div>
           </div>
 
-          <div class="card-art">
+          <div class="card-art" data-country="france">
             <img class="element" src="./media/Дама с собачкой.jpg" />
             <p class="text-card">Анри Селин</p>
             <p class="title-card">Дама с собачкой</p>
             <div class="description-card"><p>Акрил, бумага (50х80)</p></div>
-            <div class="price-card"><p>16 500 руб</p></div>
-            <div class="btn-card"><a href="#">В корзину</a></div>
+            <div class="price-card"><p>16 500 UAH</p></div>
+            <div class="btn-card"><button type="button">В корзину</button></div>
           </div>
 
-          <div class="card-art">
+          <div class="card-art" data-country="france">
             <img class="element" src="./media/Процедура.jpg" />
             <p class="text-card">Франсуа Дюпон</p>
             <p class="title-card">Процедура</p>
             <div class="description-card">
               <p>Цветная литография (40х60)</p>
             </div>
-            <div class="price-card"><p>20 000 руб</p></div>
-            <div class="btn-card"><a href="#">В корзину</a></div>
+            <div class="price-card"><p>20 000 UAH</p></div>
+            <div class="btn-card"><button type="button">В корзину</button></div>
           </div>
 
-          <div class="card-art">
+          <div class="card-art" data-country="germany">
             <img class="element" src="./media/Роза.jpg" />
             <p class="text-card">Луи Детуш</p>
             <p class="title-card">Роза</p>
             <div class="description-card"><p>Бумага, акрил (50х80)</p></div>
-            <div class="price-card"><p>12 000 руб</p></div>
-            <div class="btn-card"><a href="#">В корзину</a></div>
+            <div class="price-card"><p>12 000 UAH</p></div>
+            <div class="btn-card"><button type="button">В корзину</button></div>
           </div>
 
-          <div class="card-art">
+          <div class="card-art" data-country="england">
             <img class="element" src="./media/Птичья трапеза.jpg" />
             <p class="text-card">Франсуа Дюпон</p>
             <p class="title-card">Птичья трапеза</p>
             <div class="description-card">
               <p>Цветная литография (40х60)</p>
             </div>
-            <div class="price-card"><p>22 500 руб</p></div>
-            <div class="btn-card"><a href="#">В корзину</a></div>
+            <div class="price-card"><p>22 500 UAH</p></div>
+            <div class="btn-card"><button type="button">В корзину</button></div>
           </div>
 
-          <div class="card-art">
+          <div class="card-art" data-country="england">
             <img class="element" src="./media/Пейзаж с рыбой.jpg" />
             <p class="text-card">Пьер Моранж</p>
             <p class="title-card">Пейзаж с рыбой</p>
             <div class="description-card">
               <p>Цветная литография (40х60)</p>
             </div>
-            <div class="price-card"><p>20 000 руб</p></div>
-            <div class="btn-card"><a href="#">В корзину</a></div>
+            <div class="price-card"><p>20 000 UAH</p></div>
+            <div class="btn-card"><button type="button">В корзину</button></div>
           </div>
         </div>
       </section>
-      <section class="newbies">
+      <section class="newbies" id="new">
         <div class="container">
           <h2 class="title newbies__title">
             Новая коллекция французких авторов
@@ -218,7 +218,7 @@
       <div class="container content__footer">
         <div class="left-footer">
           <img class="link" src="./media/linkhouse.png" alt="link House" />
-          <a href="#" class="number">+7 (999) 543-54-54</a>
+          <a href="#" class="number">+8 (999) 543-54-54</a>
           <p class="masterskaya">Мастерская</p>
         </div>
         <div class="right-footer">
@@ -260,5 +260,6 @@
         </div>
       </div>
     </footer>
+    <script src="./script.js"></script>
   </body>
 </html>
